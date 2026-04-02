@@ -1,1 +1,0 @@
-/home/andrew-secondary/Documents/Personal/Github/APs_PasswordManager_Version2-main/password_api/target/debug/password_api: /home/andrew-secondary/Documents/Personal/Github/APs_PasswordManager_Version2-main/password_api/src/main.rs
