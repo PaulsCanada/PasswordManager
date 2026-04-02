@@ -17,7 +17,7 @@ sudo systemctl status mysql
 
 3. Log in as root, set a password
 sudo mysql
->ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'MyNewRootPassword123!';
+>ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'Y O U R P A S S W O R D';
 FLUSH PRIVILEGES;
 EXIT;
 
